@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cams-biometrics": {
+      "type": "http",
+      "url": "https://agents.camsbiometrics.com"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "universal-biometrics-agent",
+  "displayName": "Universal Biometrics Agent",
+  "version": "1.0.0",
+  "description": "Manage your Cams Biometrics account by chatting. Check and diagnose devices, read attendance logs and summaries, manage device users, open doors and run device commands, manage connectors (integrations) and test with demo, trial or sandbox terminals, handle support tickets, invoices, renewals and notification e-mails, and browse products, request quotes and place proforma orders. Works only on the account you sign in with (OAuth). Claude asks before every change, nothing is paid through the plugin, and card, password and fingerprint values stay hidden unless you explicitly ask.",
+  "author": {
+    "name": "Cams Biometrics",
+    "email": "agent@camsbiometrics.com",
+    "url": "https://camsbiometrics.com"
+  },
+  "homepage": "https://agents.camsbiometrics.com/docs",
+  "license": "Apache-2.0",
+  "repository": "https://github.com/camsbiometrics/cams-biometrics-claude-plugin",
+  "keywords": [
+    "biometric",
+    "attendance",
+    "devices",
+    "access-control",
+    "hr",
+    "mcp"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "cams-biometrics",
+  "owner": {
+    "name": "Cams Biometrics",
+    "email": "agent@camsbiometrics.com"
+  },
+  "plugins": [
+    {
+      "name": "universal-biometrics-agent",
+      "source": "./",
+      "description": "Manage Cams Biometrics devices, users, attendance, connectors, support, billing and orders from Claude Code."
+    }
+  ]
+}
