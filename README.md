@@ -38,22 +38,11 @@ and renewals create a proforma with a payment page that you open and pay yoursel
 | `account-and-billing` | Account overview, invoices, renewals, notification e-mails |
 | `buy-cams-products` | Products, prices, compatible machines, quotes, cart and orders |
 
-## Requirements
+## Account
 
-- Claude Code.
-- A Cams Biometrics account (https://camsbiometrics.com) with AI agent (MCP) access.
-  Access is switched on the first time you connect. If you see a "contact Cams"
-  message, contact Cams support.
-- A browser on the same computer, for sign-in.
-
-## Sign in
-
-1. Start Claude Code and ask Claude something about your Cams account.
-2. Claude Code asks you to connect the Cams Biometrics connector.
-3. Your browser opens the Cams sign-in page. Sign in and approve access.
-
-Each connection appears under **Connected Apps** in the Cams portal, where you can
-revoke it at any time.
+Works with a Cams Biometrics account that has AI agent access. You sign in on the
+Cams sign-in page, and each connection appears under **Connected Apps** in the Cams
+portal, where you can revoke it at any time.
 
 ## Try it
 
@@ -70,20 +59,6 @@ revoke it at any time.
 
 Card numbers, passwords and fingerprint values stay hidden unless you explicitly ask
 to see them. Privacy policy: https://agents.camsbiometrics.com/privacy-policy
-
-## Troubleshooting
-
-- **"MCP access is not enabled for this account":** contact Cams to turn on access.
-  Reconnecting will not help.
-- **Sign-in expired or rejected:** reconnect the Cams Biometrics connector in Claude
-  Code and sign in again.
-- **Tools missing:** check that the Cams Biometrics connector is connected, then
-  restart Claude Code.
-
-## Using Gemini CLI?
-
-The Gemini CLI extension for the same connector is at
-https://github.com/camsbiometrics/cams-biometrics-agent.
 
 ## License
 
