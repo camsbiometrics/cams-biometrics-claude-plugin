@@ -1,8 +1,8 @@
 # Universal Biometrics Agent: Claude plugin
 
 Manage your Cams Biometrics devices, device users and attendance from Claude Code,
-in plain language. The plugin connects Claude to the Cams Biometrics connector at
-`https://agents.camsbiometrics.com` and adds skills for common tasks.
+in plain language. The plugin connects Claude to the Cams Biometrics connector and adds skills for
+common tasks.
 
 It contains no server code and no credentials. Everything runs against the Cams
 Biometrics account you sign in with.
@@ -62,7 +62,7 @@ to see them. Privacy policy: https://agents.camsbiometrics.com/privacy-policy
 
 ## License
 
-Apache-2.0. See `LICENSE`.
+Apache-2.0.
 
 ## Support
 
