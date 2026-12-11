@@ -46,10 +46,6 @@ and renewals create a proforma with a payment page that you open and pay yoursel
   message, contact Cams support.
 - A browser on the same computer, for sign-in.
 
-## Install
-
-Add **Universal Biometrics Agent** from the Claude plugin directory.
-
 ## Sign in
 
 1. Start Claude Code and ask Claude something about your Cams account.
@@ -77,7 +73,7 @@ to see them. Privacy policy: https://agents.camsbiometrics.com/privacy-policy
 
 ## Troubleshooting
 
-- **"MCP access is not enabled for this account":** contact Cams to finish setup.
+- **"MCP access is not enabled for this account":** contact Cams to turn on access.
   Reconnecting will not help.
 - **Sign-in expired or rejected:** reconnect the Cams Biometrics connector in Claude
   Code and sign in again.
