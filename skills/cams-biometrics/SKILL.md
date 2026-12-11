@@ -6,15 +6,16 @@ description: Use whenever the user asks about their Cams Biometrics account thro
 # Cams Biometrics: core rules
 
 Cams Biometrics makes biometric attendance and access-control terminals and runs a
-cloud portal (https://camsbiometrics.com). The `cams-biometrics` MCP server acts only
+cloud portal. The Cams Biometrics connector acts only
 on the devices and data of the Cams Biometrics account the user signed in with.
 Partner accounts also see their customers' terminals.
 
 ## Signing in
 
-- The connector uses OAuth. The first time, run `/mcp`, pick `cams-biometrics`, and
-  sign in at camsbiometrics.com in the browser.
-- An authentication error means "reconnect the connector with `/mcp`". Never ask the
+- The connector uses OAuth. The first time it is used, Claude Code opens the Cams
+  sign-in page in the browser and the user signs in there.
+- An authentication error means the user should reconnect the Cams Biometrics
+  connector and sign in again. Never ask the
   user to paste a password, token, API key or card details into the chat.
 - A "contact Cams" error means MCP access is not enabled for the account, or the
   connection is read-only and cannot make changes. Reconnecting will not help; the
@@ -37,9 +38,9 @@ Partner accounts also see their customers' terminals.
 - User lists show only WHICH credentials exist (for example card: yes,
   fingerprints: 2), not their values. Set `reveal_credentials=true` only when the
   user explicitly asks to see actual values; when they do ask, return them.
-- To show a user's photo, call `find_device_user` with `include_photo_url=true` for
-  one employee. It returns a link that expires in 3 hours. Never fetch it or print
-  image data.
+- To show a user's photo, ask `find_device_user` to include the photo for one
+  employee. The photo reference it returns expires in 3 hours. Give it to the user as
+  returned; never open it or print image data.
 - Times returned as Unix seconds should be shown as readable local dates and times.
 - Raw `status_code` / `type_code` values (invoices, account overview) are reported as
   given; never guess what they mean.
@@ -121,7 +122,7 @@ only when the user names that door.
 | Attach, switch on/off, test or remove a connector | `manage_terminal_connectors` |
 | Map terminal user IDs to HR/payroll IDs | `manage_employee_id_mapping` |
 | A terminal's trial / demo / sandbox set-up | `view_terminal_sandbox` |
-| Create a demo or trial terminal, start/end a sandbox, set callback URL, test punch | `manage_terminal_sandbox` |
+| Create a demo or trial terminal, start/end a sandbox, set the callback endpoint, test punch | `manage_terminal_sandbox` |
 
 **Support, billing and buying**
 
@@ -129,7 +130,7 @@ only when the user names that door.
 |---|---|
 | My support tickets, or one ticket's conversation | `view_support_tickets` |
 | Raise, reply to, close or reopen a ticket | `manage_support_ticket` |
-| Invoices and proformas, with payment links | `list_invoices` |
+| Invoices and proformas, with payment pages | `list_invoices` |
 | Who gets which notification e-mail | `view_notification_settings` |
 | Change notification e-mail recipients | `change_notification_settings` |
 | Services due for renewal, or a renewal price | `view_renewals` |
@@ -140,4 +141,4 @@ only when the user names that door.
 | Turn the cart into a proforma invoice | `place_order` |
 
 Never pay, and never ask for card or bank details: orders and renewals create a
-proforma with a `pay_url` that the user opens and pays themselves.
+proforma with a payment page that the user opens and pays on themselves.

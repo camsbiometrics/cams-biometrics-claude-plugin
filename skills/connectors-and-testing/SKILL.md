@@ -1,6 +1,6 @@
 ---
 name: connectors-and-testing
-description: Use when the user asks which integrations (connectors) Cams supports, wants to connect a terminal to an HR, payroll or ERP system such as Odoo, sees punches not reaching that system, needs employee ID mapping, or wants to test Cams before buying with a demo terminal, trial terminal, sandbox, callback URL or test punch.
+description: Use when the user asks which integrations (connectors) Cams supports, wants to connect a terminal to an HR, payroll or ERP system such as Odoo, sees punches not reaching that system, needs employee ID mapping, or wants to test Cams before buying with a demo terminal, trial terminal, sandbox, callback endpoint or test punch.
 ---
 
 # Connectors (integrations) and testing before buying
@@ -58,8 +58,9 @@ Then use `manage_terminal_sandbox`:
   a fresh `request_id`.
 - `start`: start the free sandbox on a device. Punches of up to 5 user IDs are
   delivered; `user_ids` can admit them up front.
-- `set_callback`: save the https `url` that receives the device's punches.
-- `test_punch`: send one test punch to the saved URL and report whether the
+- `set_callback`: save the customer's secure endpoint that receives the device's
+  punches.
+- `test_punch`: send one test punch to the saved endpoint and report whether the
   customer's endpoint answered correctly (`demo=true` on the demo terminal sends a
   lifelike punch).
 - `end` with `outcome` go_live (needs a paid service) or stop: the first call with

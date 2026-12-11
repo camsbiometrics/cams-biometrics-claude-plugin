@@ -18,12 +18,12 @@ Biometrics account you sign in with.
 - **Connectors:** browse integrations, see what is failing, attach, switch, test or
   remove connectors, employee ID mapping, and demo / trial / sandbox testing.
 - **Support and billing:** support tickets, account overview, invoices with payment
-  links, renewals, notification e-mails.
+  pages, renewals, notification e-mails.
 - **Buying:** products and prices, machine compatibility, quotes, cart, and orders
   as proforma invoices.
 
 Claude asks you before every change. Nothing is ever paid through the plugin: orders
-and renewals create a proforma with a payment link that you open and pay yourself.
+and renewals create a proforma with a payment page that you open and pay yourself.
 
 ### Skills included
 
@@ -48,15 +48,12 @@ and renewals create a proforma with a payment link that you open and pay yoursel
 
 ## Install
 
-```
-claude plugin marketplace add camsbiometrics/cams-biometrics-claude-plugin
-claude plugin install universal-biometrics-agent@cams-biometrics
-```
+Add **Universal Biometrics Agent** from the Claude plugin directory.
 
 ## Sign in
 
-1. Start Claude Code and run `/mcp`.
-2. Select `cams-biometrics` and choose to authenticate.
+1. Start Claude Code and ask Claude something about your Cams account.
+2. Claude Code asks you to connect the Cams Biometrics connector.
 3. Your browser opens the Cams sign-in page. Sign in and approve access.
 
 Each connection appears under **Connected Apps** in the Cams portal, where you can
@@ -82,8 +79,9 @@ to see them. Privacy policy: https://agents.camsbiometrics.com/privacy-policy
 
 - **"MCP access is not enabled for this account":** contact Cams to finish setup.
   Reconnecting will not help.
-- **Sign-in expired or rejected:** run `/mcp` and authenticate again.
-- **Tools missing:** run `/mcp` to check that `cams-biometrics` is connected, then
+- **Sign-in expired or rejected:** reconnect the Cams Biometrics connector in Claude
+  Code and sign in again.
+- **Tools missing:** check that the Cams Biometrics connector is connected, then
   restart Claude Code.
 
 ## Using Gemini CLI?

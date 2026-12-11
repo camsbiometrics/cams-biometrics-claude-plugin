@@ -6,7 +6,7 @@ description: Use when the user asks what Cams Biometrics products they can buy, 
 # Buying Cams products
 
 Follow the core rules in the `cams-biometrics` skill. Nothing here charges money:
-orders become a proforma invoice that the user pays themselves through a link.
+orders become a proforma invoice that the user pays themselves on a payment page.
 
 ## Products and prices
 
@@ -45,6 +45,6 @@ before sending. Nothing is ordered or charged.
    omit it to ship to the billing address). Show the lines, tax and total and get an
    explicit yes.
 4. Then call `place_order` with `confirm=true` and a fresh `request_id`. Relay the
-   proforma total and `pay_url`: the user opens it, signs in and pays there.
+   proforma total and payment page: the user opens it, signs in and pays there.
 
 Never pay, and never ask for card or bank details.

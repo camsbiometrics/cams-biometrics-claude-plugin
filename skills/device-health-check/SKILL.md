@@ -10,7 +10,7 @@ Follow the core rules in the `cams-biometrics` skill.
 ## One terminal is not working
 
 1. Call `diagnose_terminal` for that device. It checks last connection, recent
-   punches, paid service validity, sandbox, connectors or callback URL, time zone and
+   punches, paid service validity, sandbox, connectors or callback endpoint, time zone and
    stuck commands, and returns findings (most serious first), each with a fix.
 2. Explain the findings in plain words, most serious first, with the suggested fix.
 3. Dig deeper only where a finding points:

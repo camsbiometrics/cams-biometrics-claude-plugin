@@ -29,8 +29,8 @@ device → `enroll_device_user`.
 
 - `add_device_user`: some devices accept only numeric user IDs. If the add is
   refused for that reason, ask for a numeric ID; do not retry with the same value.
-  `user_type` is `USER` (default) or `ADMIN`. A photo is optional; prefer
-  `photo_url` with a public image link. Never invent fingerprint or face data.
+  `user_type` is `USER` (default) or `ADMIN`. A photo is optional; prefer a
+  publicly reachable image. Never invent fingerprint or face data.
 - `copy_device_users`: both devices must be the same type; if they are not, the tool
   refuses and nothing is copied. To copy without cards and passwords, set
   `include_credentials=false`. Results report copied, pending, failed and not-found

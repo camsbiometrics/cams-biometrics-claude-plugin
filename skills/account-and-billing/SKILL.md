@@ -1,6 +1,6 @@
 ---
 name: account-and-billing
-description: Use when the user asks about their Cams Biometrics account summary, invoices or proformas, payment links, services that are expiring or need renewal, renewal prices, or who receives Cams notification e-mails.
+description: Use when the user asks about their Cams Biometrics account summary, invoices or proformas, payment pages, services that are expiring or need renewal, renewal prices, or who receives Cams notification e-mails.
 ---
 
 # Account, invoices, renewals and notifications
@@ -16,8 +16,8 @@ dates as readable dates. Report raw status codes as given.
 ## Invoices
 
 `list_invoices` lists invoices and proformas for the last `days` (default 30),
-newest first, with amount, due date and payment link. Partner accounts also see their
-direct customers. This tool cannot pay: give the user the payment link. Report
+newest first, with amount, due date and payment page. Partner accounts also see their
+direct customers. This tool cannot pay: point the user to the payment page. Report
 `status_code` and `type_code` exactly as given; never guess their meaning.
 
 ## Renewals
@@ -30,7 +30,7 @@ direct customers. This tool cannot pay: give the user the payment link. Report
 3. To renew: `renew_service` with `confirm=false` first. It returns the quote and
    changes nothing. Show the terminals, new end dates and total, and get an explicit
    yes. Then call again with `confirm=true` and a fresh `request_id`.
-4. Relay the `pay_url`: the user opens it, signs in and pays there. The service is
+4. Relay the payment page the tool returns: the user opens it, signs in and pays there. The service is
    extended once paid. Never pay, and never ask for card or bank details.
 
 ## Notification e-mails
